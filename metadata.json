@@ -1,0 +1,6 @@
+{
+  "name": "Focus Flow",
+  "description": "Trợ lý quản lý công việc thông minh giúp ra quyết định nhanh, kiểm soát lịch trình.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Focus Flow</string>
+    <string name="empty_tasks_tip">Bạn đang rảnh rỗi — Hãy làm gì đó thú vị nhé! 🎉</string>
+    <string name="add_task">Thêm nhiệm vụ</string>
+    <string name="quick_suggest_title">Bắt đầu nhanh (Quick Action)</string>
+    <string name="quick_suggest_subtitle">Tôi sẵn sàng cho:</string>
+    <string name="quick_suggest_15">15 phút</string>
+    <string name="quick_suggest_30">30 phút</string>
+    <string name="quick_suggest_60">60 phút</string>
+    <string name="quick_suggest_empty">Bạn đang trống lịch — hãy nghỉ ngơi! 🎉</string>
+    <string name="task_title_placeholder">Tên nhiệm vụ...</string>
+    <string name="task_desc_placeholder">Mô tả chi tiết (tùy chọn)...</string>
+    <string name="task_duration_placeholder">Dự lượng (phút)...</string>
+    <string name="save_task">Lưu nhiệm vụ 🎯</string>
+    <string name="eisenhower_filter_label">Ma trận Eisenhower:</string>
+    <string name="energy_filter_label">Mức năng lượng:</string>
+    <string name="q1_long">Q1: Khẩn cấp &amp; Quan trọng (Đỏ)</string>
+    <string name="q2_long">Q2: Quan trọng nhưng Chưa khẩn cấp (Xanh)</string>
+    <string name="q3_long">Q3: Khẩn cấp nhưng Chưa quan trọng (Vàng)</string>
+    <string name="q4_long">Q4: Chưa quan trọng &amp; Chưa khẩn cấp (Xám)</string>
+    <string name="energy_high">Mức năng lượng: Cao ⚡</string>
+    <string name="energy_medium">Mức năng lượng: Trung bình 🌊</string>
+    <string name="energy_low">Mức năng lượng: Thấp 🍂</string>
+</resources>
